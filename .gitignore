@@ -1,0 +1,26 @@
+
+# Added during Mac migration
+.env
+.env.*
+!.env.example
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+.pytest_cache/
+.swarm/
+.claude-flow/
+ruvector.db
+.claude/settings.local.json
+.DS_Store
+._*
